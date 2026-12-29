@@ -38,6 +38,7 @@ export default defineConfig({
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     trace: 'on-first-retry',
+    // trace: 'retain-on-failure',
 
     // Tempo maximo para açoes interativas (default: 10000). Ex: click, fill, etc.
     // Quando o valor e zero, herda o timeout da configuração global. Quando nao definido, o playwright usa o valor padrao.
